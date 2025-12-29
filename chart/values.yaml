@@ -5,8 +5,8 @@ global:
   imagePullSecret:
     name: docker-registry
   image:
-    registry: <registry-server>
-    tag: latest
+    registry: lucasjluft
+    tag: v1
 srv:
   bindings:
     auth:
